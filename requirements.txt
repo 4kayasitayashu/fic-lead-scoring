@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+jupyter
+ipykernel
+sqlalchemy
+pymysql
+python-dotenv
+joblib
+streamlit==1.68.0

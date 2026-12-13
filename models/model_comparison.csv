@@ -1,0 +1,3 @@
+Model,Accuracy,High Potential Recall,High Potential Precision
+Logistic Regression,72.48,55,68
+Random Forest,71.87,56,66
