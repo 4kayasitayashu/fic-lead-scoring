@@ -1,234 +1,293 @@
-# ✦ FicZon Inc. | AI-Powered Lead Intelligence & Sales Effectiveness
+# FICZON INC.
+## AI-Powered Lead Intelligence & Sales Effectiveness
 
-\<p align="center">
+**Transforming Sales Data into Smarter Business Decisions with Machine Learning.**
 
-\<strong>Transforming raw sales leads into actionable business intelligence using Machine Learning.\</strong>
-
-\<br/>\<br/>
-
-&#x20; \<a href="[https://ficleadscoring.streamlit.app/](https://ficleadscoring.streamlit.app/)">
-&#x20;   \<strong>↗ LIVE DEMO — EXPLORE THE APPLICATION\</strong>
-&#x20; \</a>
-
-\<br/>\<br/>
-
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Machine%20Learning-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Interactive%20App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Interactive%20App-Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Status-Deployed-success?style=for-the-badge](https://img.shields.io/badge/Status-Deployed-success?style=for-the-badge)" />
-
-\</p>
+[![LIVE DEMO](https://img.shields.io/badge/🚀_LIVE_DEMO-Explore_Application-FF4B4B?style=for-the-badge)](https://ficleadscoring.streamlit.app/)
+[![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Machine Learning](https://img.shields.io/badge/Machine_Learning-Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![Streamlit](https://img.shields.io/badge/Web_App-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![GitHub](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/4kayasitayashu/fic-lead-scoring)
 
 ---
 
-## ◈ 01. Project Vision
+## 01 | PROJECT OVERVIEW
 
-**What if a sales team could identify its most promising leads before spending valuable time pursuing them?**
+FicZon Inc. is facing challenges related to declining sales effectiveness and the manual categorization of incoming leads.
 
-FicZon Inc. faces a business challenge involving declining sales effectiveness and the manual categorization of incoming leads.
+This project presents a Machine Learning-based solution designed to analyze historical sales lead information and predict whether a lead belongs to the **High Potential** or **Low Potential** category.
 
-This project introduces a Machine Learning-powered lead intelligence solution that analyzes historical lead information and predicts whether a lead belongs to the **High Potential** or **Low Potential** category.
+By transforming historical lead data into predictive insights, the solution aims to help sales teams prioritize promising opportunities, improve follow-up strategies, and make more informed business decisions.
 
-The objective is simple: enable smarter lead prioritization, support sales decisions, and help teams focus their efforts where they matter most.
+### Project Highlights
 
-## ◈ 02. Live Application
+- End-to-end Data Science workflow.
+- Exploratory Data Analysis and business insights.
+- Automated data preprocessing.
+- Multiple Machine Learning model comparisons.
+- Lead category prediction.
+- Interactive Streamlit dashboard.
+- Cloud deployment with Streamlit Community Cloud.
 
-\<p align="center">
+---
 
-### Experience the project in action
+## 02 | LIVE APPLICATION
 
-&#x20; \<a href="[https://ficleadscoring.streamlit.app/](https://ficleadscoring.streamlit.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/OPEN%20LIVE%20APPLICATION-Launch%20Streamlit%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/OPEN%20LIVE%20APPLICATION-Launch%20Streamlit%20App-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />
-&#x20; \</a>
+### Explore the Interactive Lead Intelligence Dashboard
 
-&#x20; \<br/>
+[![Launch Streamlit Application](https://img.shields.io/badge/OPEN_LIVE_APPLICATION-CLICK_HERE-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://ficleadscoring.streamlit.app/)
 
-**Live URL:** [https://ficleadscoring.streamlit.app/](https://ficleadscoring.streamlit.app/)
+**Live Application:** https://ficleadscoring.streamlit.app/
 
-\</p>
+The application provides four main sections:
 
-The interactive application includes:
+| Application Module | Description |
+|---|---|
+| Dashboard Overview | Explore lead distribution and project statistics. |
+| Lead Prediction | Predict lead potential using user-provided attributes. |
+| Model Performance | Compare trained Machine Learning models. |
+| About Project | Understand the business problem and methodology. |
 
-- **Dashboard Overview** — Explore lead category distribution and key project statistics.
-- **Lead Prediction** — Enter lead attributes and generate a predicted lead category.
-- **Model Performance** — Compare the performance of different Machine Learning models.
-- **About Project** — Understand the business problem, methodology, and project limitations.
+---
 
-## ◈ 03. Business Challenge
+## 03 | BUSINESS PROBLEM
 
-| Business Challenge                     | Proposed Solution                 |
-| -------------------------------------- | --------------------------------- |
-| Manual lead categorization             | Automated ML-based classification |
-| Difficulty identifying promising leads | High/Low Potential predictions    |
-| Time spent pursuing low-quality leads  | Data-driven prioritization        |
-| Limited visibility into lead patterns  | Exploratory Data Analysis         |
+FicZon Inc. receives leads through different sources, including digital channels and website enquiries.
 
-**Business Goal:** Build a predictive solution that supports the sales team in identifying and prioritizing potential business opportunities.
+Manually evaluating and categorizing every lead can be time-consuming. It may also result in promising opportunities being overlooked.
 
-## ◈ 04. Dataset Intelligence
+### Challenges and Proposed Solutions
 
-The original dataset contains:
+| Business Challenge | Proposed Solution |
+|---|---|
+| Manual lead categorization | Automated Machine Learning classification |
+| Difficulty identifying promising leads | High Potential / Low Potential prediction |
+| Time spent pursuing low-quality leads | Data-driven lead prioritization |
+| Limited visibility into lead patterns | Exploratory Data Analysis |
+| Inconsistent lead evaluation | Standardized predictive workflow |
 
-| Dataset Attribute            | Value |
-| ---------------------------- | ----: |
-| Total Records                | 7,422 |
-| Original Features            |     9 |
-| Records Used for Modeling    | 7,340 |
-| High Potential Leads         | 2,849 |
-| Low Potential Leads          | 4,491 |
-| Excluded Open Status Records |    82 |
+**Business Objective:** Develop a predictive solution that supports sales teams in identifying and prioritizing potential business opportunities.
 
-### Features Used
+---
 
+## 04 | DATASET OVERVIEW
+
+The original dataset contains 7,422 records and 9 columns.
+
+### Dataset Statistics
+
+| Metric | Value |
+|---|---:|
+| Total Records | 7,422 |
+| Original Features | 9 |
+| Records Used for Modeling | 7,340 |
+| High Potential Leads | 2,849 |
+| Low Potential Leads | 4,491 |
+| Excluded Open Status Records | 82 |
+
+### Original Dataset Features
+
+- Created
 - Product_ID
 - Source
+- Mobile
+- EMAIL
 - Sales_Agent
 - Location
 - Delivery_Mode
-- Created_Year
-- Created_Month
-- Created_Day
-- Created_Hour
+- Status
 
 Customer mobile numbers and email addresses were excluded from the predictive feature set.
 
-**Data Privacy:** The original customer dataset and database credentials are intentionally excluded from this public repository.
+**Data Privacy:** The original customer dataset and database credentials are not included in this public repository.
 
-## ◈ 05. Exploratory Data Analysis
+---
 
-The analysis focused on understanding the patterns and characteristics of the sales leads.
+## 05 | DATA CLEANING & FEATURE ENGINEERING
 
-Key analytical areas:
+The following data preparation steps were performed:
 
-- Lead status distribution
-- Lead acquisition source analysis
-- Sales agent performance
-- Conversion rate analysis
-- Missing-value identification
-- Date and time feature engineering
-- High Potential vs. Low Potential distribution
+- Identified missing and invalid values.
+- Replaced blank strings and invalid entries with missing values.
+- Converted the Created column into datetime format.
+- Extracted year, month, day, and hour features.
+- Analyzed lead status distribution.
+- Created a binary lead category target.
+- Excluded records with an unresolved Open status.
+- Prepared categorical and numerical features for model training.
 
-### Key Findings
+### Features Used for Prediction
 
-- Junk Lead was the most frequent original lead status.
-- Call was the leading lead source by volume.
-- Sales-Agent-4 generated the highest lead volume.
-- Overall conversion rate in the original dataset was approximately 11.48%.
-- Conversion rates varied across lead sources and sales agents.
+| Feature Type | Features |
+|---|---|
+| Categorical | Product_ID, Source, Sales_Agent, Location, Delivery_Mode |
+| Numerical | Created_Year, Created_Month, Created_Day, Created_Hour |
 
-These observations provide useful context for understanding the dataset and identifying opportunities for improving sales effectiveness.
+### Target Classification
 
-## ◈ 06. Machine Learning Methodology
+The original lead statuses were mapped into two categories.
 
-An end-to-end Machine Learning workflow was implemented.
+| High Potential | Low Potential |
+|---|---|
+| Potential | Junk Lead |
+| In Progress Positive | Not Responding |
+| Long Term | Just Enquiry |
+| CONVERTED | In Progress Negative |
+| converted | LOST |
+
+**Important:** This target mapping is an analytical assumption made for this project. It is not an officially supplied target label.
+
+The Open category was excluded because its potential could not be confidently determined.
+
+---
+
+## 06 | EXPLORATORY DATA ANALYSIS
+
+Exploratory Data Analysis was performed to understand lead characteristics and discover patterns in sales performance.
+
+### Key Analytical Areas
+
+- Lead status distribution.
+- Lead source analysis.
+- Sales agent performance.
+- Conversion rate analysis.
+- Missing value analysis.
+- Date and time patterns.
+- High Potential vs. Low Potential distribution.
+
+### Key Business Findings
+
+| Observation | Insight |
+|---|---|
+| Most frequent lead status | Junk Lead |
+| Leading lead source by volume | Call |
+| Highest lead volume by agent | Sales-Agent-4 |
+| Overall conversion rate | Approximately 11.48% |
+
+Conversion rates varied across lead sources and sales agents, indicating opportunities for more targeted sales strategies.
+
+---
+
+## 07 | MACHINE LEARNING WORKFLOW
+
+The project follows a structured end-to-end Machine Learning pipeline.
 
 ```text
-Historical Sales Data
-        |
-        v
-Data Cleaning & Validation
-        |
-        v
-Exploratory Data Analysis
-        |
-        v
-Feature Engineering
-        |
-        v
-Target Classification
-        |
-        v
-Train-Test Split (80:20)
-        |
-        v
-Data Preprocessing
-        |
-        v
-Machine Learning Models
-        |
-        v
-Model Evaluation
-        |
-        v
-Selected Model
-        |
-        v
-Streamlit Prediction App
+                 HISTORICAL SALES DATA
+                           |
+                           v
+                 DATA CLEANING
+                           |
+                           v
+              EXPLORATORY DATA ANALYSIS
+                           |
+                           v
+                 FEATURE ENGINEERING
+                           |
+                           v
+                TARGET CLASSIFICATION
+                           |
+                           v
+                 TRAIN-TEST SPLIT
+                      80 : 20
+                           |
+                           v
+                 DATA PREPROCESSING
+                           |
+                           v
+              MACHINE LEARNING MODELS
+                           |
+             +-------------+-------------+
+             |             |             |
+             v             v             v
+          Logistic      Random       Balanced
+         Regression     Forest      Logistic Reg.
+             |             |             |
+             +-------------+-------------+
+                           |
+                           v
+                   MODEL EVALUATION
+                           |
+                           v
+                  SELECTED MODEL
+                           |
+                           v
+                 STREAMLIT WEB APP
+                           |
+                           v
+                  LEAD PREDICTION
 ```
 
-### Target Classification Strategy
+### Data Preprocessing Pipeline
 
-The original lead statuses were mapped into two categories:
+**Categorical Features**
+- Most Frequent Imputation.
+- One-Hot Encoding.
+- Unknown category handling.
 
-| High Potential       | Low Potential        |
-| -------------------- | -------------------- |
-| Potential            | Junk Lead            |
-| In Progress Positive | Not Responding       |
-| Long Term            | Just Enquiry         |
-| CONVERTED            | In Progress Negative |
-| converted            | LOST                 |
+**Numerical Features**
+- Median Imputation.
+- Standard Scaling.
 
-The `Open` status was excluded because its potential could not be confidently determined.
+The preprocessing operations were integrated into Scikit-learn pipelines to ensure consistent transformations during training and prediction.
 
-*Note: This target mapping is an analytical assumption made for this project, not an officially provided target label.*
+---
 
-### Preprocessing Pipeline
+## 08 | MODEL PERFORMANCE
 
-- Missing-value imputation
-- One-Hot Encoding for categorical features
-- Standard Scaling for numerical features
-- ColumnTransformer for combined preprocessing
-- Stratified train-test splitting
+Three Machine Learning models were trained and evaluated using a stratified 80:20 train-test split.
 
-The preprocessing steps were integrated into the model pipelines to maintain consistent transformations during training and prediction.
+### Performance Comparison
 
-## ◈ 07. Model Performance & Evaluation
-
-Three Machine Learning models were trained and evaluated.
-
-| Model                        | Accuracy | High Potential Recall | High Potential F1 |
-| ---------------------------- | -------: | --------------------: | ----------------: |
-| Logistic Regression          |   72.48% |                   55% |               61% |
-| Random Forest                |   71.87% |                   56% |               61% |
-| Balanced Logistic Regression |   70.57% |               **73%** |           **66%** |
+| Model | Accuracy | High Potential Recall | High Potential F1 |
+|---|---:|---:|---:|
+| Logistic Regression | 72.48% | 55% | 61% |
+| Random Forest | 71.87% | 56% | 61% |
+| Balanced Logistic Regression | 70.57% | **73%** | **66%** |
 
 ### Selected Model: Balanced Logistic Regression
 
 The Balanced Logistic Regression model was selected as the preferred candidate.
 
-**Why?**
+**Reason for Selection**
 
-Accuracy alone does not represent the complete business objective.
+Accuracy alone does not fully represent the project's business objective.
 
-For this project, identifying promising leads is particularly important. The balanced model achieved a higher recall of 73% for High Potential leads, compared with 55% and 56% for the other models.
+Identifying promising leads is particularly important. The balanced model achieved **73% recall for High Potential leads**, compared with 55% and 56% for the other models.
 
-This makes it more suitable for the project's lead-identification priority, despite a lower overall accuracy.
+This means it identifies a larger proportion of actual High Potential leads, although it also introduces more false-positive predictions.
 
-\<blockquote>
-&#x20; \*\*Key Insight:\*\* The preferred model prioritizes identifying more potentially valuable leads rather than maximizing overall accuracy alone.
-\</blockquote>
+The model was therefore selected based on the project's priority of reducing missed sales opportunities.
 
-## ◈ 08. Technology Stack
+---
 
-| Category          | Technologies              |
-| ----------------- | ------------------------- |
-| Programming       | Python                    |
-| Data Manipulation | Pandas, NumPy             |
-| Visualization     | Matplotlib, Seaborn       |
-| Machine Learning  | Scikit-learn              |
-| Database          | MySQL, SQLAlchemy         |
-| Model Persistence | Joblib                    |
-| Development       | Jupyter Notebook, VS Code |
-| Web Application   | Streamlit                 |
-| Version Control   | Git, GitHub               |
-| Deployment        | Streamlit Community Cloud |
+## 09 | TECHNOLOGY STACK
 
-## ◈ 09. Repository Structure
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Data Manipulation | Pandas, NumPy |
+| Data Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-learn |
+| Database | MySQL |
+| Database Connectivity | SQLAlchemy, PyMySQL |
+| Model Persistence | Joblib |
+| Development Environment | Jupyter Notebook, VS Code |
+| Web Application | Streamlit |
+| Version Control | Git, GitHub |
+| Deployment | Streamlit Community Cloud |
+
+---
+
+## 10 | PROJECT STRUCTURE
 
 ```text
 fic-lead-scoring/
 │
 ├── app.py
 │
-├── requirements.txt
 ├── README.md
+├── requirements.txt
 ├── .gitignore
 │
 ├── notebooks/
@@ -239,15 +298,17 @@ fic-lead-scoring/
     └── model_comparison.csv
 ```
 
-## ◈ 10. Run the Project Locally
+---
 
-Want to explore the application on your own machine?
+## 11 | RUN THE PROJECT LOCALLY
+
+Follow these instructions to run the application on your local machine.
 
 ### Prerequisites
 
-- Python 3.10 or higher
-- Git
-- VS Code (recommended)
+- Python 3.10 or higher.
+- Git installed.
+- VS Code (recommended).
 
 ### Step 1 — Clone the Repository
 
@@ -255,7 +316,7 @@ Want to explore the application on your own machine?
 git clone https://github.com/4kayasitayashu/fic-lead-scoring.git
 ```
 
-### Step 2 — Navigate to the Project
+### Step 2 — Navigate to the Project Folder
 
 ```bash
 cd fic-lead-scoring
@@ -267,7 +328,9 @@ cd fic-lead-scoring
 python -m venv .venv
 ```
 
-### Step 4 — Activate the Environment (Windows CMD)
+### Step 4 — Activate the Virtual Environment
+
+For Windows CMD:
 
 ```bash
 .venv\Scripts\activate.bat
@@ -279,7 +342,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-### Step 6 — Launch the Application
+### Step 6 — Launch the Streamlit Application
 
 ```bash
 streamlit run app.py
@@ -291,85 +354,98 @@ streamlit run app.py
 http://localhost:8501
 ```
 
-The application will open in your default browser.
-
-## ◈ 11. Deployment
-
-The application is deployed using **Streamlit Community Cloud** and connected to the GitHub repository.
-
-| Deployment Component | Configuration                         |
-| -------------------- | ------------------------------------- |
-| Platform             | Streamlit Community Cloud             |
-| Repository           | 4kayasitayashu/fic-lead-scoring       |
-| Branch               | main                                  |
-| Main Application     | app.py                                |
-| Dependencies         | requirements.txt                      |
-| Model Artifact       | models/best_lead_prediction_model.pkl |
-
-**Explore the deployed application:**
-[https://ficleadscoring.streamlit.app/](https://ficleadscoring.streamlit.app/)
-
-## ◈ 12. Business Recommendations
-
-Based on the analytical findings:
-
-1. Prioritize High Potential leads for timely follow-ups.
-2. Use lead source performance to guide acquisition strategies.
-3. Monitor sales agent conversion rates alongside lead volumes.
-4. Review low-potential predictions before automatically discarding leads.
-5. Periodically retrain and evaluate the model using updated sales data.
-
-## ◈ 13. Limitations & Future Scope
-
-### Current Limitations
-
-- Lead category labels are based on an assumed mapping of existing statuses.
-- The `Open` category was excluded from model training.
-- Evaluation was performed using a train-test split.
-- Predicted probabilities are model estimates, not guaranteed conversion probabilities.
-- Model performance may change as customer behavior and sales patterns evolve.
-
-### Future Enhancements
-
-- Add real-time CRM integration.
-- Implement automated model retraining.
-- Introduce lead scoring and prioritization.
-- Monitor model drift and prediction quality.
-- Add explainable AI using SHAP.
-- Build advanced sales performance analytics.
-
-## ◈ 14. Project Deliverables
-
-| Deliverable                       | Availability |
-| --------------------------------- | ------------ |
-| Exploratory Data Analysis         | Included     |
-| Data Preprocessing                | Included     |
-| ML Model Comparison               | Included     |
-| Trained Model                     | Included     |
-| Interactive Streamlit Application | Live         |
-| Project Notebook                  | Included     |
-| Documentation                     | Included     |
-
-## ◈ 15. Connect & Explore
-
-**GitHub Repository:**
-[https://github.com/4kayasitayashu/fic-lead-scoring](https://github.com/4kayasitayashu/fic-lead-scoring)
-
-**Live Application:**
-[https://ficleadscoring.streamlit.app/](https://ficleadscoring.streamlit.app/)
+The application will automatically open in your default browser.
 
 ---
 
-\<p align="center">
+## 12 | STREAMLIT CLOUD DEPLOYMENT
 
-**Built with Python, Machine Learning & Streamlit.**
+The application is deployed using Streamlit Community Cloud and connected to the GitHub repository.
 
-&#x20; \<br/>
+### Deployment Configuration
 
-*Turning Sales Data into Smarter Decisions.*
+| Configuration | Value |
+|---|---|
+| Deployment Platform | Streamlit Community Cloud |
+| GitHub Repository | 4kayasitayashu/fic-lead-scoring |
+| Branch | main |
+| Main File | app.py |
+| Dependencies | requirements.txt |
+| Model File | models/best_lead_prediction_model.pkl |
 
-\<br/>\<br/>
+### Access the Deployed Application
+
+[**Launch FicZon Lead Intelligence Application ↗**](https://ficleadscoring.streamlit.app/)
+
+---
+
+## 13 | BUSINESS RECOMMENDATIONS
+
+Based on the analytical findings, the following recommendations can support sales effectiveness:
+
+1. Prioritize High Potential leads for timely follow-ups.
+2. Analyze lead source performance to guide marketing and acquisition strategies.
+3. Monitor sales agent conversion rates alongside total lead volume.
+4. Review Low Potential predictions before automatically discarding leads.
+5. Periodically retrain and evaluate the model using updated sales data.
+
+---
+
+## 14 | LIMITATIONS & FUTURE SCOPE
+
+### Current Limitations
+
+- Target labels are based on an assumed mapping of original lead statuses.
+- The Open category was excluded from model training.
+- Model evaluation was performed using a train-test split.
+- Predicted probabilities are estimates, not guaranteed conversion probabilities.
+- Performance may change when new lead data differs from the training data.
+- The model has not yet been validated as a production-grade sales system.
+
+### Future Enhancements
+
+- Real-time CRM integration.
+- Automated model retraining.
+- Advanced lead scoring and prioritization.
+- Model drift monitoring.
+- Explainable AI using SHAP.
+- Advanced sales performance analytics.
+- Continuous model evaluation.
+
+---
+
+## 15 | PROJECT DELIVERABLES
+
+| Deliverable | Status |
+|---|---|
+| Data Cleaning & Preprocessing | Completed |
+| Exploratory Data Analysis | Completed |
+| Feature Engineering | Completed |
+| Machine Learning Model Training | Completed |
+| Model Comparison | Completed |
+| Model Saving & Loading | Completed |
+| Interactive Streamlit Application | Deployed |
+| Project Documentation | Included |
+
+---
+
+## 16 | PROJECT LINKS
+
+| Resource | Link |
+|---|---|
+| GitHub Repository | [View Source Code](https://github.com/4kayasitayashu/fic-lead-scoring) |
+| Live Streamlit Application | [Open Live Demo](https://ficleadscoring.streamlit.app/) |
+
+---
+
+## FINAL THOUGHT
+
+This project demonstrates an end-to-end Data Science workflow, from raw data preparation and exploratory analysis to Machine Learning model development, evaluation, and interactive deployment.
+
+**The goal is not just to predict leads, but to turn sales data into smarter decisions.**
+
+---
+
+**Built with Python | Machine Learning | Scikit-learn | Streamlit**
 
 ⭐ If you find this project interesting, consider giving the repository a star!
-
-\</p>
